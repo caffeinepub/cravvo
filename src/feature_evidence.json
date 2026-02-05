@@ -1,0 +1,216 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-modern-premium-saas-style-responsive-mobile-first-marketing-homepage-for-cravvo-that-matches-the-tone-clean-intelligent-operational-trust-driven-minimal-yet-powerful-similar-sensibility-to-stripe-toast-square-and-clearly-positions-cravvo-as-a-dine-in-restaurant-operating-system-not-delivery-discount-use-english-for-all-user-facing-copy",
+      "featureTitle": "Create a modern, premium, SaaS-style responsive (mobile-first) marketing homepage for “Cravvo” that matches the tone: clean, intelligent, operational, trust-driven, minimal yet powerful (similar sensibility to Stripe / Toast / Square), and clearly positions Cravvo as a dine-in restaurant operating system (not delivery/discount). Use English for all user-facing copy.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/Layout.tsx",
+        "frontend/src/components/marketing/Section.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-required-homepage-sections-in-the-specified-order-with-the-provided-headlines-ctas-and-bullet-content-hero-headline-dine-faster-serve-smarter-subheadline-ctas-for-restaurants-and-for-diners-problem-section-how-cravvo-works-visual-flow-core-product-pillars-for-customers-for-restaurants-smart-kitchen-advantage-kitchen-order-grouping-explanation-pricing-basic-1-499-month-pro-3-999-month-enterprise-custom-why-cravvo-wins-and-final-call-to-action-with-partner-with-cravvo-and-request-a-demo",
+      "featureTitle": "Implement the required homepage sections in the specified order with the provided headlines, CTAs, and bullet content: Hero (headline “Dine Faster. Serve Smarter.” + subheadline + CTAs “For Restaurants” and “For Diners”), Problem section, How Cravvo Works (visual flow), Core Product Pillars, For Customers, For Restaurants, Smart Kitchen Advantage (Kitchen Order Grouping explanation), Pricing (Basic ₹1,499/month; Pro ₹3,999/month; Enterprise Custom), Why Cravvo Wins, and final Call to Action with “Partner With Cravvo” and “Request a Demo”.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/HomePage.tsx",
+        "frontend/src/components/marketing/sections/HeroSection.tsx",
+        "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-and-implement-a-clear-how-cravvo-works-visual-flow-diagram-desktop-horizontal-stepped-timeline-mobile-vertical-stepper-using-icons-and-short-labels-for-each-step-plus-subtle-animations-for-progression-e-g-fade-slide-in-on-scroll",
+      "featureTitle": "Design and implement a clear “How Cravvo Works” visual flow diagram (desktop: horizontal/stepped timeline; mobile: vertical stepper), using icons and short labels for each step, plus subtle animations for progression (e.g., fade/slide-in on scroll).",
+      "files": [
+        "frontend/src/components/marketing/HowItWorksFlow.tsx",
+        "frontend/src/components/marketing/sections/HowCravvoWorksSection.tsx",
+        "frontend/src/hooks/useInView.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-core-product-pillars-section-presenting-the-five-pillars-as-a-premium-saas-feature-grid-with-icons-and-1-2-sentence-explanations-1-table-reservation-pre-order-2-smart-slot-prep-time-intelligence-3-60-40-split-payment-model-4-real-time-add-on-ordering-5-kitchen-order-grouping",
+      "featureTitle": "Create “Core Product Pillars” section presenting the five pillars as a premium SaaS feature grid with icons and 1–2 sentence explanations: (1) Table Reservation + Pre-Order, (2) Smart Slot & Prep-Time Intelligence, (3) 60/40 Split Payment Model, (4) Real-Time Add-On Ordering, (5) Kitchen Order Grouping.",
+      "files": [
+        "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-separate-for-customers-and-for-restaurants-sections-with-benefit-lists-matching-the-provided-bullets-using-a-clear-visual-split-e-g-two-columns-on-desktop-stacked-on-mobile-and-incorporating-lightweight-dashboard-style-visuals-for-the-restaurant-side",
+      "featureTitle": "Create separate “For Customers” and “For Restaurants” sections with benefit lists matching the provided bullets, using a clear visual split (e.g., two columns on desktop; stacked on mobile) and incorporating lightweight “dashboard-style” visuals for the restaurant side.",
+      "files": [
+        "frontend/src/components/marketing/sections/ForCustomersSection.tsx",
+        "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-smart-kitchen-advantage-section-explaining-kitchen-order-grouping-with-the-provided-concepts-batch-preparation-of-similar-dishes-time-based-grouping-reduced-stress-manpower-faster-consistent-service-using-a-clear-mini-diagram-or-annotated-card-layout",
+      "featureTitle": "Implement “Smart Kitchen Advantage” section explaining Kitchen Order Grouping with the provided concepts (batch preparation of similar dishes, time-based grouping, reduced stress/manpower, faster consistent service) using a clear mini-diagram or annotated card layout.",
+      "files": [
+        "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-problem-section-highlighting-long-wait-times-no-shows-hurting-revenue-kitchen-overload-during-peak-hours-and-inefficient-table-turnover-explicitly-emphasize-that-existing-systems-treat-reservations-and-ordering-separately",
+      "featureTitle": "Implement the Problem section highlighting long wait times, no-shows hurting revenue, kitchen overload during peak hours, and inefficient table turnover; explicitly emphasize that existing systems treat reservations and ordering separately.",
+      "files": [
+        "frontend/src/components/marketing/sections/ProblemSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-premium-pricing-section-for-restaurants-with-three-plans-basic-pro-enterprise-using-saas-style-pricing-cards-clearly-communicating-scalability-and-value-include-one-primary-action-e-g-request-a-demo-aligned-with-pricing",
+      "featureTitle": "Implement a premium Pricing section for restaurants with three plans (Basic, Pro, Enterprise) using SaaS-style pricing cards, clearly communicating scalability and value. Include one primary action (e.g., “Request a Demo”) aligned with pricing.",
+      "files": [
+        "frontend/src/components/marketing/sections/PricingSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-final-call-to-action-section-with-the-cta-headline-and-two-buttons-labeled-exactly-partner-with-cravvo-and-request-a-demo-ensure-ctas-are-visually-prominent-and-accessible",
+      "featureTitle": "Implement a final Call to Action section with the CTA headline and two buttons labeled exactly “Partner With Cravvo” and “Request a Demo”. Ensure CTAs are visually prominent and accessible.",
+      "files": [
+        "frontend/src/components/marketing/sections/FinalCTASection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-define-and-apply-a-cohesive-visual-theme-system-across-the-homepage-colors-typography-spacing-and-component-styling-consistent-with-premium-operational-saas-avoid-blue-purple-gradients-use-a-distinct-coherent-palette-suited-for-a-restaurant-ops-infrastructure-brand",
+      "featureTitle": "Define and apply a cohesive visual theme system across the homepage (colors, typography, spacing, and component styling) consistent with “premium operational SaaS”. Avoid blue+purple gradients; use a distinct, coherent palette suited for a restaurant-ops infrastructure brand.",
+      "files": [
+        "frontend/src/components/marketing/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-and-use-generated-static-image-assets-logo-illustrations-under-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend-do-not-serve-images-through-the-backend",
+      "featureTitle": "Add and use generated static image assets (logo + illustrations) under frontend/public/assets/generated and reference them directly from the frontend (do not serve images through the backend).",
+      "files": [
+        "frontend/src/components/marketing/BrandMark.tsx",
+        "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
+        "frontend/src/components/marketing/sections/HeroSection.tsx",
+        "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

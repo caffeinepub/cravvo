@@ -1,0 +1,87 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-05T16:37:24.537Z",
+  "summary": "Homepage marketing components and sections were added and wired into App, including hero, problem, how-it-works flow with scroll-in animations, pillars, customer/restaurant benefits with a dashboard image, smart kitchen section with diagram image, pricing, why-cravvo-wins, and final CTA. However, changes appear to violate the “immutable paths must not be edited” constraint by adding/replacing files under backend/main.mo and frontend/src/hooks/*, and the provided generated icon-set asset is not referenced (Lucide icons are used instead).",
+  "missing_requirements": [
+    {
+      "id": "REQ-11",
+      "requirement": "Add and use generated static image assets (logo + illustrations) under frontend/public/assets/generated and reference them directly from the frontend (do not serve images through the backend).",
+      "reason": "The homepage references several generated images, but the required generated icon set (cravvo-icons-set.dim_1024x1024.png) is not referenced anywhere in the visible diff; icons are implemented via lucide-react instead. The diff also does not show the actual asset files under frontend/public/assets/generated (they may be in omitted files), so only the missing usage of the icon set can be asserted from the shown code.",
+      "evidence": [
+        "frontend/src/components/marketing/HowItWorksFlow.tsx",
+        "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx",
+        "frontend/src/components/marketing/sections/ForCustomersSection.tsx",
+        "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
+        "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx",
+        "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Backend actor replaced/added as an empty actor implementation.",
+      "reason": "The BuildRequest is for a marketing homepage and explicitly constrains the backend to remain single-actor and discourages backend changes; adding/replacing backend/main.mo with `actor {}` is not requested by any requirement and may remove existing backend functionality.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Changes/additions to immutable frontend hook paths (useActor.ts and useInternetIdentity.ts).",
+      "reason": "The BuildRequest states these frontend paths must not be edited. The diff shows these files being added (which still constitutes changing those immutable paths) without any requirement asking for auth/actor hook work for a marketing homepage.",
+      "evidence": [
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/hooks/useInternetIdentity.ts"
+      ]
+    },
+    {
+      "description": "Added site header navigation buttons and extra CTAs ('Request Demo', 'Get Started') beyond the specified homepage CTA requirements.",
+      "reason": "REQ-2/REQ-9 specify exact CTAs for the Hero and Final CTA sections; a persistent header with additional CTA labels is not requested.",
+      "evidence": [
+        "frontend/src/components/marketing/Layout.tsx"
+      ]
+    },
+    {
+      "description": "Pricing plan feature entitlements and positioning claims (e.g., 'AI-driven scheduling', 'On-premise deployment option', 'API access', 'SLA guarantee').",
+      "reason": "The BuildRequest only requires plan names and exact price strings plus a clear next-step action; these additional feature claims are not requested and may be considered out of scope for “marketing-site visuals only.”",
+      "evidence": [
+        "frontend/src/components/marketing/sections/PricingSection.tsx",
+        "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx",
+        "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.68,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/marketing/BrandMark.tsx",
+    "frontend/src/components/marketing/HomePage.tsx",
+    "frontend/src/components/marketing/HowItWorksFlow.tsx",
+    "frontend/src/components/marketing/Layout.tsx",
+    "frontend/src/components/marketing/Section.tsx",
+    "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx",
+    "frontend/src/components/marketing/sections/FinalCTASection.tsx",
+    "frontend/src/components/marketing/sections/ForCustomersSection.tsx",
+    "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
+    "frontend/src/components/marketing/sections/HeroSection.tsx",
+    "frontend/src/components/marketing/sections/HowCravvoWorksSection.tsx",
+    "frontend/src/components/marketing/sections/PricingSection.tsx",
+    "frontend/src/components/marketing/sections/ProblemSection.tsx",
+    "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx",
+    "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInView.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/lib/utils.ts",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

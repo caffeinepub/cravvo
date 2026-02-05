@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Design and build a modern, premium, SaaS-style marketing website for Cravvo (a B2B2C dine-in restaurant operations platform) that clearly communicates its dine-in operating-system positioning and core workflow (reserve → pre-order → 60/40 payment → smart kitchen → dine-in add-ons).",
+  "architectural_notes": [
+    "Project name: Cravvo",
+    "Website tone/brand: clean, intelligent, operational, premium; trust-driven scalable SaaS; minimal like Stripe/Toast/Square",
+    "Homepage must include: Hero (headline/subheadline) + dual CTAs (For Restaurants / For Diners); Problem; How it Works flow; Core Product Pillars; For Customers; For Restaurants; Smart Kitchen Advantage; Pricing (Basic ₹1,499/mo, Pro ₹3,999/mo, Enterprise custom); Why Cravvo Wins; Final CTA (Partner With Cravvo / Request a Demo)",
+    "Key differentiation messaging: not delivery/discount; integrated dine-in OS combining reservations, pre-ordering, smart kitchen coordination, and split payments to reduce wait/chaos",
+    "Design requirements: mobile-first responsive, clean typography, clear icons/flow diagrams, subtle workflow animations, dashboard-style visuals for restaurant side"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Cravvo wordmark logo, minimal premium SaaS style (cravvo-logo.dim_512x160.png)\n- Hero illustration showing a premium operational dine-in flow (reservation, pre-order, prep, arrival), abstract SaaS style (hero-ops-illustration.dim_1600x900.png)\n- Set of 8 minimal line icons for workflow steps and pillars, consistent stroke and style (cravvo-icons-set.dim_1024x1024.png)\n- Dashboard-style mock panel illustration for restaurant operations (kitchen/workload/slots), premium SaaS UI look (restaurant-dashboard-visual.dim_1400x900.png)\n- Simple kitchen order grouping mini-diagram illustration (kitchen-grouping-diagram.dim_1200x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-modern-premium-saas-style-responsive-mobile-first-marketing-homepage-for-cravvo-that-matches-the-tone-clean-intelligent-operational-trust-driven-minimal-yet-powerful-similar-sensibility-to-stripe-toast-square-and-clearly-positions-cravvo-as-a-dine-in-restaurant-operating-system-not-delivery-discount-use-english-for-all-user-facing-copy",
+      "title": "Create a modern, premium, SaaS-style responsive (mobile-first) marketing homepage for “Cravvo” that matches the tone: clean, intelligent, operational, trust-driven, minimal yet powerful (similar sensibility to Stripe / Toast / Square), and clearly positions Cravvo as a dine-in restaurant operating system (not delivery/discount). Use English for all user-facing copy.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-required-homepage-sections-in-the-specified-order-with-the-provided-headlines-ctas-and-bullet-content-hero-headline-dine-faster-serve-smarter-subheadline-ctas-for-restaurants-and-for-diners-problem-section-how-cravvo-works-visual-flow-core-product-pillars-for-customers-for-restaurants-smart-kitchen-advantage-kitchen-order-grouping-explanation-pricing-basic-1-499-month-pro-3-999-month-enterprise-custom-why-cravvo-wins-and-final-call-to-action-with-partner-with-cravvo-and-request-a-demo",
+      "title": "Implement the required homepage sections in the specified order with the provided headlines, CTAs, and bullet content: Hero (headline “Dine Faster. Serve Smarter.” + subheadline + CTAs “For Restaurants” and “For Diners”), Problem section, How Cravvo Works (visual flow), Core Product Pillars, For Customers, For Restaurants, Smart Kitchen Advantage (Kitchen Order Grouping explanation), Pricing (Basic ₹1,499/month; Pro ₹3,999/month; Enterprise Custom), Why Cravvo Wins, and final Call to Action with “Partner With Cravvo” and “Request a Demo”.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-implement-a-clear-how-cravvo-works-visual-flow-diagram-desktop-horizontal-stepped-timeline-mobile-vertical-stepper-using-icons-and-short-labels-for-each-step-plus-subtle-animations-for-progression-e-g-fade-slide-in-on-scroll",
+      "title": "Design and implement a clear “How Cravvo Works” visual flow diagram (desktop: horizontal/stepped timeline; mobile: vertical stepper), using icons and short labels for each step, plus subtle animations for progression (e.g., fade/slide-in on scroll).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-core-product-pillars-section-presenting-the-five-pillars-as-a-premium-saas-feature-grid-with-icons-and-1-2-sentence-explanations-1-table-reservation-pre-order-2-smart-slot-prep-time-intelligence-3-60-40-split-payment-model-4-real-time-add-on-ordering-5-kitchen-order-grouping",
+      "title": "Create “Core Product Pillars” section presenting the five pillars as a premium SaaS feature grid with icons and 1–2 sentence explanations: (1) Table Reservation + Pre-Order, (2) Smart Slot & Prep-Time Intelligence, (3) 60/40 Split Payment Model, (4) Real-Time Add-On Ordering, (5) Kitchen Order Grouping.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-separate-for-customers-and-for-restaurants-sections-with-benefit-lists-matching-the-provided-bullets-using-a-clear-visual-split-e-g-two-columns-on-desktop-stacked-on-mobile-and-incorporating-lightweight-dashboard-style-visuals-for-the-restaurant-side",
+      "title": "Create separate “For Customers” and “For Restaurants” sections with benefit lists matching the provided bullets, using a clear visual split (e.g., two columns on desktop; stacked on mobile) and incorporating lightweight “dashboard-style” visuals for the restaurant side.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-smart-kitchen-advantage-section-explaining-kitchen-order-grouping-with-the-provided-concepts-batch-preparation-of-similar-dishes-time-based-grouping-reduced-stress-manpower-faster-consistent-service-using-a-clear-mini-diagram-or-annotated-card-layout",
+      "title": "Implement “Smart Kitchen Advantage” section explaining Kitchen Order Grouping with the provided concepts (batch preparation of similar dishes, time-based grouping, reduced stress/manpower, faster consistent service) using a clear mini-diagram or annotated card layout.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-problem-section-highlighting-long-wait-times-no-shows-hurting-revenue-kitchen-overload-during-peak-hours-and-inefficient-table-turnover-explicitly-emphasize-that-existing-systems-treat-reservations-and-ordering-separately",
+      "title": "Implement the Problem section highlighting long wait times, no-shows hurting revenue, kitchen overload during peak hours, and inefficient table turnover; explicitly emphasize that existing systems treat reservations and ordering separately.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-premium-pricing-section-for-restaurants-with-three-plans-basic-pro-enterprise-using-saas-style-pricing-cards-clearly-communicating-scalability-and-value-include-one-primary-action-e-g-request-a-demo-aligned-with-pricing",
+      "title": "Implement a premium Pricing section for restaurants with three plans (Basic, Pro, Enterprise) using SaaS-style pricing cards, clearly communicating scalability and value. Include one primary action (e.g., “Request a Demo”) aligned with pricing.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-final-call-to-action-section-with-the-cta-headline-and-two-buttons-labeled-exactly-partner-with-cravvo-and-request-a-demo-ensure-ctas-are-visually-prominent-and-accessible",
+      "title": "Implement a final Call to Action section with the CTA headline and two buttons labeled exactly “Partner With Cravvo” and “Request a Demo”. Ensure CTAs are visually prominent and accessible.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-define-and-apply-a-cohesive-visual-theme-system-across-the-homepage-colors-typography-spacing-and-component-styling-consistent-with-premium-operational-saas-avoid-blue-purple-gradients-use-a-distinct-coherent-palette-suited-for-a-restaurant-ops-infrastructure-brand",
+      "title": "Define and apply a cohesive visual theme system across the homepage (colors, typography, spacing, and component styling) consistent with “premium operational SaaS”. Avoid blue+purple gradients; use a distinct, coherent palette suited for a restaurant-ops infrastructure brand.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-and-use-generated-static-image-assets-logo-illustrations-under-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend-do-not-serve-images-through-the-backend",
+      "title": "Add and use generated static image assets (logo + illustrations) under frontend/public/assets/generated and reference them directly from the frontend (do not serve images through the backend).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create Cravvo SaaS-style responsive homepage with required sections, CTAs, product pillars, workflow visual flow, and pricing",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Cravvo",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

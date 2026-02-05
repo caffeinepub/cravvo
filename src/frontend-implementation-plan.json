@@ -1,0 +1,271 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Cravvo premium SaaS marketing homepage (responsive)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a modern, premium, mobile-first responsive marketing homepage for Cravvo with clear dine-in operating system positioning and English-only copy.",
+      "acceptanceCriteria": [
+        "Homepage renders without layout breakage across mobile, tablet, and desktop breakpoints.",
+        "Visual tone is premium SaaS (clean typography, strong spacing, consistent component styling).",
+        "Copy and section framing clearly distinguishes Cravvo from delivery/discount apps and emphasizes “dine-in operating system” positioning."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page marketing homepage container for Cravvo, implementing a clean SaaS layout, mobile-first section stacking, and English-only positioning copy emphasizing a dine-in restaurant operating system (not delivery/discount). Use shadcn-ui primitives (e.g., Button/Card) for consistent premium styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/marketing/Layout.tsx",
+          "operation": "create",
+          "description": "Add a reusable marketing layout (header with wordmark + anchor navigation, max-width container, section spacing) to keep the homepage consistent and responsive. Use shadcn-ui components where appropriate (e.g., Button for header CTAs); verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/marketing/Section.tsx",
+          "operation": "create",
+          "description": "Create a small section wrapper component to standardize paddings, headings, and responsive spacing across all homepage sections for a premium SaaS feel."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement all required homepage sections in the specified order with the exact required hero CTAs, pricing strings, workflow steps, and Why Cravvo Wins points.",
+      "acceptanceCriteria": [
+        "All listed sections are present on the homepage and appear in the requested order.",
+        "Hero uses the exact provided headline, subheadline, and CTA button labels.",
+        "Pricing cards display the exact plan names and prices (including ₹ and “/month”), with Enterprise as “Custom”.",
+        "“How Cravvo Works” displays all 7 steps as written: Reserve table → Pre-order food → Pay 60% advance → Kitchen prepares smartly → Arrive to a ready table → Add items during dine-in → Pay remaining 40%.",
+        "Why Cravvo Wins includes all listed points: built for dine-in not delivery; balanced risk sharing; operational intelligence; strong unit economics; infrastructure-level product."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the homepage composition that renders sections in the required order: Hero, Problem, How Cravvo Works, Core Product Pillars, For Customers, For Restaurants, Smart Kitchen Advantage, Pricing, Why Cravvo Wins, Final CTA. Ensure the hero headline/subheadline and all required labels/strings match exactly where specified. Use shadcn-ui layout-friendly primitives for cards/buttons; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/HeroSection.tsx",
+          "operation": "create",
+          "description": "Implement the Hero section with exact headline “Dine Faster. Serve Smarter.”, required subheadline, and two CTA buttons labeled exactly “For Restaurants” and “For Diners”. Reference the required hero illustration asset at frontend/public/assets/generated/hero-ops-illustration.dim_1600x900.png. Use shadcn-ui Button for CTAs; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx",
+          "operation": "create",
+          "description": "Implement the “Why Cravvo Wins” section and include all required points (built for dine-in not delivery; balanced risk sharing; operational intelligence; strong unit economics; infrastructure-level product) in a premium SaaS-style list/card layout. Use shadcn-ui Card where helpful; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the homepage composition into the app by rendering the new HomePage as the primary view (single-page experience) without introducing additional routes."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Design and implement the “How Cravvo Works” visual flow diagram with icons, responsive layout (horizontal desktop / vertical mobile), and subtle scroll-triggered animations.",
+      "acceptanceCriteria": [
+        "Flow diagram is readable and visually structured on mobile and desktop.",
+        "Each step has an icon and label; order matches the provided sequence.",
+        "Animations are subtle (no jarring motion), run smoothly, and do not block interaction."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/HowCravvoWorksSection.tsx",
+          "operation": "create",
+          "description": "Implement the “How Cravvo Works” section container that presents the 7-step flow exactly in order and delegates rendering to a dedicated flow component."
+        },
+        {
+          "path": "frontend/src/components/marketing/HowItWorksFlow.tsx",
+          "operation": "create",
+          "description": "Create the responsive flow diagram: desktop horizontal/stepped timeline and mobile vertical stepper, each step with an icon + short label matching the required sequence. Use the generated icons set at frontend/public/assets/generated/cravvo-icons-set.dim_1024x1024.png as the icon source (e.g., via sprite-like cropping or individual presentations as appropriate). Add subtle enter animations on scroll (fade/slide) without blocking interactions."
+        },
+        {
+          "path": "frontend/src/hooks/useInView.ts",
+          "operation": "create",
+          "description": "Add a lightweight IntersectionObserver-based hook to trigger subtle on-scroll reveal animations used by the workflow steps (and optionally other sections) while remaining smooth and accessible."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create the “Core Product Pillars” section as a premium SaaS feature grid with icons and concise descriptions for all five pillars.",
+      "acceptanceCriteria": [
+        "All five pillars are displayed with distinct icons and concise descriptions.",
+        "Layout adapts from a multi-column grid on desktop to stacked cards on mobile without overcrowding."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx",
+          "operation": "create",
+          "description": "Implement a responsive feature grid showing the five pillars with distinct icons and 1–2 sentence explanations for each: Table Reservation + Pre-Order; Smart Slot & Prep-Time Intelligence; 60/40 Split Payment Model; Real-Time Add-On Ordering; Kitchen Order Grouping. Use the generated icons set at frontend/public/assets/generated/cravvo-icons-set.dim_1024x1024.png for consistent iconography, and use shadcn-ui Card for premium feature tiles; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create separate “For Customers” and “For Restaurants” sections with required benefit bullets and a dashboard-style visual on the restaurant side.",
+      "acceptanceCriteria": [
+        "Customer benefits list contains all five bullets exactly (wording can be sentence-cased but meaning preserved).",
+        "Restaurant benefits list contains all five bullets exactly (wording can be sentence-cased but meaning preserved).",
+        "Restaurant side includes at least one dashboard-style illustration/mock panel (static visual) that looks like SaaS operational tooling."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/ForCustomersSection.tsx",
+          "operation": "create",
+          "description": "Implement the “For Customers” section with a clear benefit list containing: Minimal waiting; Faster food service; Live order status; Flexible add-ons; Predictable dining schedules. Use a clean list style with consistent icon bullets (from frontend/public/assets/generated/cravvo-icons-set.dim_1024x1024.png) to match the premium SaaS aesthetic."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
+          "operation": "create",
+          "description": "Implement the “For Restaurants” section with a clear benefit list containing: Reduced no-shows; Higher table turnover; Optimized kitchen workload; Higher average order value; Predictable peak-hour operations. Include the required dashboard-style static visual by referencing frontend/public/assets/generated/restaurant-dashboard-visual.dim_1400x900.png. Use shadcn-ui Card to frame the dashboard mock panel and benefits; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement the “Smart Kitchen Advantage” section explaining Kitchen Order Grouping with a simple visual aid.",
+      "acceptanceCriteria": [
+        "Section explicitly covers all four listed points.",
+        "Includes a simple visual aid (mini-diagram/cards) reinforcing grouping/batching concept."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx",
+          "operation": "create",
+          "description": "Implement the section explaining Kitchen Order Grouping, explicitly covering: batch preparation of similar dishes; time-based grouping; reduced stress/manpower; faster consistent service. Include a visual aid by embedding frontend/public/assets/generated/kitchen-grouping-diagram.dim_1200x600.png and/or annotated cards. Use shadcn-ui Card for the annotated layout; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Implement the Problem section with the four required pain points and explicit callout that reservations and ordering are treated separately by existing systems.",
+      "acceptanceCriteria": [
+        "All four problem bullets are present.",
+        "Text explicitly calls out the fragmentation: reservations and ordering handled separately in existing systems."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/ProblemSection.tsx",
+          "operation": "create",
+          "description": "Create the Problem section that highlights: long wait times; no-shows hurting revenue; kitchen overload during peak hours; inefficient table turnover. Include explicit copy stating that existing systems treat reservations and ordering separately. Use shadcn-ui Card for premium callout blocks; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Implement a premium Pricing section with three SaaS-style pricing cards and a clear next-step action aligned with pricing.",
+      "acceptanceCriteria": [
+        "Three pricing cards render with the exact plan names and price strings.",
+        "Pricing layout is readable on mobile and visually balanced on desktop.",
+        "There is a clear next-step action associated with pricing (button/link)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/PricingSection.tsx",
+          "operation": "create",
+          "description": "Implement a SaaS-style pricing section with three cards showing exact strings: Basic – ₹1,499/month; Pro – ₹3,999/month; Enterprise – Custom. Include one clear primary action aligned with pricing (e.g., a “Request a Demo” button). Use shadcn-ui Card and Button for consistent premium pricing UI; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Implement the final Call to Action section with two prominent, accessible buttons labeled exactly as specified.",
+      "acceptanceCriteria": [
+        "CTA section contains both buttons with exact labels.",
+        "Buttons meet basic accessibility (keyboard focus visible, sufficient contrast)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/FinalCTASection.tsx",
+          "operation": "create",
+          "description": "Create the final CTA section with a clear CTA headline and two buttons labeled exactly “Partner With Cravvo” and “Request a Demo”. Use shadcn-ui Button variants to make CTAs prominent and ensure focus-visible styles and contrast; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Define and apply a cohesive premium operational SaaS visual theme (palette, typography, spacing, component styling) avoiding blue+purple gradients.",
+      "acceptanceCriteria": [
+        "Theme is consistent across all sections (headings, body, cards, buttons, icons).",
+        "Palette avoids a blue+purple gradient look and remains premium and trust-oriented.",
+        "Typography is clean and readable with clear hierarchy (hero > section titles > body)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create the global stylesheet imported by main.tsx to define the cohesive theme via CSS variables (background/foreground, primary/secondary, muted, borders), base typography, spacing defaults, and focus-visible styling. Choose a distinct premium palette suitable for restaurant-ops infrastructure and avoid blue+purple gradient aesthetics."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions (as needed) to support the chosen premium palette and consistent radii/shadows/typography scale across the homepage while keeping styling cohesive and minimal."
+        },
+        {
+          "path": "frontend/src/components/marketing/Layout.tsx",
+          "operation": "modify",
+          "description": "Apply consistent typography hierarchy, spacing rhythm, and component styling (buttons/cards) across the layout to reinforce the premium operational SaaS theme. Use shadcn-ui primitives where appropriate; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add and reference required generated static image assets from frontend/public/assets/generated with direct static paths (no backend delivery).",
+      "acceptanceCriteria": [
+        "All required generated images are placed in frontend/public/assets/generated.",
+        "Homepage references these assets via static paths and renders them correctly in production build.",
+        "No backend endpoints are created for image delivery."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/cravvo-logo.dim_512x160.png",
+          "operation": "create",
+          "description": "Add the generated Cravvo wordmark logo asset to be referenced directly by the frontend."
+        },
+        {
+          "path": "frontend/public/assets/generated/hero-ops-illustration.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated hero illustration asset to be referenced directly by the frontend."
+        },
+        {
+          "path": "frontend/public/assets/generated/cravvo-icons-set.dim_1024x1024.png",
+          "operation": "create",
+          "description": "Add the generated icons set asset to be referenced directly by the frontend."
+        },
+        {
+          "path": "frontend/public/assets/generated/restaurant-dashboard-visual.dim_1400x900.png",
+          "operation": "create",
+          "description": "Add the generated dashboard-style mock panel illustration asset to be referenced directly by the frontend."
+        },
+        {
+          "path": "frontend/public/assets/generated/kitchen-grouping-diagram.dim_1200x600.png",
+          "operation": "create",
+          "description": "Add the generated kitchen order grouping mini-diagram illustration asset to be referenced directly by the frontend."
+        },
+        {
+          "path": "frontend/src/components/marketing/BrandMark.tsx",
+          "operation": "create",
+          "description": "Create a small brand component that renders the wordmark by referencing frontend/public/assets/generated/cravvo-logo.dim_512x160.png and applies consistent sizing/alignment in header/hero."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Wire the hero illustration into the Hero section by referencing frontend/public/assets/generated/hero-ops-illustration.dim_1600x900.png and ensure responsive image sizing/cropping for mobile and desktop."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
+          "operation": "modify",
+          "description": "Wire the restaurant dashboard mock visual into the section by referencing frontend/public/assets/generated/restaurant-dashboard-visual.dim_1400x900.png with responsive layout behavior."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx",
+          "operation": "modify",
+          "description": "Wire the kitchen grouping diagram into the section by referencing frontend/public/assets/generated/kitchen-grouping-diagram.dim_1200x600.png and ensure it remains readable on mobile."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "kind": "build_request",
+  "title": "Cravvo premium SaaS marketing homepage (responsive)",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a modern, premium, SaaS-style responsive (mobile-first) marketing homepage for “Cravvo” that matches the tone: clean, intelligent, operational, trust-driven, minimal yet powerful (similar sensibility to Stripe / Toast / Square), and clearly positions Cravvo as a dine-in restaurant operating system (not delivery/discount). Use English for all user-facing copy.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Design a modern, premium, SaaS-style website for Cravvo, a B2B2C dine-in experience optimization platform for restaurants.",
+          "Tone & Feel:\n\nClean, intelligent, operational, premium\n\nTrust-driven and scalable SaaS\n\nMinimal yet powerful (like Stripe / Toast / Square)",
+          "End Goal:\nThe website should instantly communicate that Cravvo is a serious, scalable restaurant infrastructure platform, not just another food app."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage renders without layout breakage across mobile, tablet, and desktop breakpoints.",
+        "Visual tone is premium SaaS (clean typography, strong spacing, consistent component styling).",
+        "Copy and section framing clearly distinguishes Cravvo from delivery/discount apps and emphasizes “dine-in operating system” positioning."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement the required homepage sections in the specified order with the provided headlines, CTAs, and bullet content: Hero (headline “Dine Faster. Serve Smarter.” + subheadline + CTAs “For Restaurants” and “For Diners”), Problem section, How Cravvo Works (visual flow), Core Product Pillars, For Customers, For Restaurants, Smart Kitchen Advantage (Kitchen Order Grouping explanation), Pricing (Basic ₹1,499/month; Pro ₹3,999/month; Enterprise Custom), Why Cravvo Wins, and final Call to Action with “Partner With Cravvo” and “Request a Demo”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Homepage Structure (Must Include):\n\nHero Section\n\nHeadline:\n“Dine Faster. Serve Smarter.”\nSubheadline:\nCravvo helps customers skip waiting and helps restaurants run predictably with pre-planned dine-in experiences.\nCTA Buttons:\n\n“For Restaurants”\n\n“For Diners”\n\nProblem Section\n\n...",
+          "Pricing Section (Restaurants)\n\nBasic – ₹1,499/month\nPro – ₹3,999/month\nEnterprise – Custom\n...",
+          "Call to Action\n\n“Partner With Cravvo”\n\n“Request a Demo”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All listed sections are present on the homepage and appear in the requested order.",
+        "Hero uses the exact provided headline, subheadline, and CTA button labels.",
+        "Pricing cards display the exact plan names and prices (including ₹ and “/month”), with Enterprise as “Custom”.",
+        "“How Cravvo Works” displays all 7 steps as written: Reserve table → Pre-order food → Pay 60% advance → Kitchen prepares smartly → Arrive to a ready table → Add items during dine-in → Pay remaining 40%.",
+        "Why Cravvo Wins includes all listed points: built for dine-in not delivery; balanced risk sharing; operational intelligence; strong unit economics; infrastructure-level product."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Design and implement a clear “How Cravvo Works” visual flow diagram (desktop: horizontal/stepped timeline; mobile: vertical stepper), using icons and short labels for each step, plus subtle animations for progression (e.g., fade/slide-in on scroll).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "How Cravvo Works (Visual Flow)\n\nReserve table\n\nPre-order food\n\nPay 60% advance\n\nKitchen prepares smartly\n\nArrive to a ready table\n\nAdd items during dine-in\n\nPay remaining 40%",
+          "Design Requirements:\n\n... Clear icons and flow diagrams\n\nSubtle animations for workflows"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Flow diagram is readable and visually structured on mobile and desktop.",
+        "Each step has an icon and label; order matches the provided sequence.",
+        "Animations are subtle (no jarring motion), run smoothly, and do not block interaction."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create “Core Product Pillars” section presenting the five pillars as a premium SaaS feature grid with icons and 1–2 sentence explanations: (1) Table Reservation + Pre-Order, (2) Smart Slot & Prep-Time Intelligence, (3) 60/40 Split Payment Model, (4) Real-Time Add-On Ordering, (5) Kitchen Order Grouping.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Core Product Pillars\n\nTable Reservation + Pre-Order\n\nSmart Slot & Prep-Time Intelligence\n\n60/40 Split Payment Model\n\nReal-Time Add-On Ordering\n\nKitchen Order Grouping"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All five pillars are displayed with distinct icons and concise descriptions.",
+        "Layout adapts from a multi-column grid on desktop to stacked cards on mobile without overcrowding."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create separate “For Customers” and “For Restaurants” sections with benefit lists matching the provided bullets, using a clear visual split (e.g., two columns on desktop; stacked on mobile) and incorporating lightweight “dashboard-style” visuals for the restaurant side.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "For Customers Section\n\nBenefits:\n\nMinimal waiting\n\nFaster food service\n\nLive order status\n\nFlexible add-ons\n\nPredictable dining schedules\n\nFor Restaurants Section\n\nBenefits:\n\nReduced no-shows\n\nHigher table turnover\n\nOptimized kitchen workload\n\nHigher average order value\n\nPredictable peak-hour operations",
+          "Design Requirements:\n\n... Dashboard-style visuals for restaurant side"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Customer benefits list contains all five bullets exactly (wording can be sentence-cased but meaning preserved).",
+        "Restaurant benefits list contains all five bullets exactly (wording can be sentence-cased but meaning preserved).",
+        "Restaurant side includes at least one dashboard-style illustration/mock panel (static visual) that looks like SaaS operational tooling."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement “Smart Kitchen Advantage” section explaining Kitchen Order Grouping with the provided concepts (batch preparation of similar dishes, time-based grouping, reduced stress/manpower, faster consistent service) using a clear mini-diagram or annotated card layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Smart Kitchen Advantage\n\nExplain Kitchen Order Grouping:\n\nBatch preparation of similar dishes\n\nTime-based grouping\n\nReduced stress and manpower\n\nFaster, consistent service"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section explicitly covers all four listed points.",
+        "Includes a simple visual aid (mini-diagram/cards) reinforcing grouping/batching concept."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement the Problem section highlighting long wait times, no-shows hurting revenue, kitchen overload during peak hours, and inefficient table turnover; explicitly emphasize that existing systems treat reservations and ordering separately.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Problem Section\n\nClearly highlight:\n\nLong wait times\n\nNo-shows hurting revenue\n\nKitchen overload during peak hours\n\nInefficient table turnover\nEmphasize that existing systems treat reservations and ordering separately."
+        ]
+      },
+      "acceptanceCriteria": [
+        "All four problem bullets are present.",
+        "Text explicitly calls out the fragmentation: reservations and ordering handled separately in existing systems."
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Implement a premium Pricing section for restaurants with three plans (Basic, Pro, Enterprise) using SaaS-style pricing cards, clearly communicating scalability and value. Include one primary action (e.g., “Request a Demo”) aligned with pricing.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Pricing Section (Restaurants)\n\nBasic – ₹1,499/month\nPro – ₹3,999/month\nEnterprise – Custom\nClearly show SaaS value and scalability."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three pricing cards render with the exact plan names and price strings.",
+        "Pricing layout is readable on mobile and visually balanced on desktop.",
+        "There is a clear next-step action associated with pricing (button/link)."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Implement a final Call to Action section with the CTA headline and two buttons labeled exactly “Partner With Cravvo” and “Request a Demo”. Ensure CTAs are visually prominent and accessible.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Call to Action\n\n“Partner With Cravvo”\n\n“Request a Demo”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "CTA section contains both buttons with exact labels.",
+        "Buttons meet basic accessibility (keyboard focus visible, sufficient contrast)."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Define and apply a cohesive visual theme system across the homepage (colors, typography, spacing, and component styling) consistent with “premium operational SaaS”. Avoid blue+purple gradients; use a distinct, coherent palette suited for a restaurant-ops infrastructure brand.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Tone & Feel:\n\nClean, intelligent, operational, premium\n\nTrust-driven and scalable SaaS\n\nMinimal yet powerful (like Stripe / Toast / Square)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Theme is consistent across all sections (headings, body, cards, buttons, icons).",
+        "Palette avoids a blue+purple gradient look and remains premium and trust-oriented.",
+        "Typography is clean and readable with clear hierarchy (hero > section titles > body)."
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Add and use generated static image assets (logo + illustrations) under frontend/public/assets/generated and reference them directly from the frontend (do not serve images through the backend).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All required generated images are placed in frontend/public/assets/generated.",
+        "Homepage references these assets via static paths and renders them correctly in production build.",
+        "No backend endpoints are created for image delivery."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutable paths must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui.",
+    "Backend must remain single-actor (backend/main.mo). No additional backend services."
+  ],
+  "nonGoals": [
+    "Implementing actual reservation, ordering, payment processing, or 60/40 payment transaction logic.",
+    "Integrating third-party authentication beyond Internet Identity.",
+    "Adding a multi-page app with complex routing unless required for the single homepage experience.",
+    "Building an admin dashboard with real data; only marketing-site visuals are in scope."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Cravvo wordmark logo, minimal premium SaaS style (cravvo-logo.dim_512x160.png)",
+      "Hero illustration showing a premium operational dine-in flow (reservation, pre-order, prep, arrival), abstract SaaS style (hero-ops-illustration.dim_1600x900.png)",
+      "Set of 8 minimal line icons for workflow steps and pillars, consistent stroke and style (cravvo-icons-set.dim_1024x1024.png)",
+      "Dashboard-style mock panel illustration for restaurant operations (kitchen/workload/slots), premium SaaS UI look (restaurant-dashboard-visual.dim_1400x900.png)",
+      "Simple kitchen order grouping mini-diagram illustration (kitchen-grouping-diagram.dim_1200x600.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "User-facing text must be English.",
+      "Prefer premium SaaS aesthetic: clean, minimal, trust-driven; avoid blue+purple gradients unless explicitly requested."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

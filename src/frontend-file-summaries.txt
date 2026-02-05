@@ -1,0 +1,23 @@
+{
+  "frontend/src/index.css": "Global styles with custom OKLCH color system (deep slate/charcoal with vibrant orange accent), Google Fonts (Inter + Outfit), and accessibility focus styles for a premium operational SaaS aesthetic.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with custom color tokens, font families (Inter/Outfit), varied border radii, custom shadows, and scroll-triggered animation keyframes.",
+  "frontend/src/App.tsx": "Root application component that renders the HomePage marketing site.",
+  "frontend/src/components/marketing/HomePage.tsx": "Main homepage composition that orchestrates all marketing sections in the required order from Hero through Final CTA.",
+  "frontend/src/components/marketing/Layout.tsx": "Reusable marketing layout with sticky header (logo + navigation), smooth scroll anchors, and footer with attribution.",
+  "frontend/src/components/marketing/BrandMark.tsx": "Brand component that renders the Cravvo wordmark logo from static assets.",
+  "frontend/src/components/marketing/Section.tsx": "Reusable section wrapper components (Section and SectionHeader) that standardize spacing, backgrounds, and typography hierarchy across all homepage sections.",
+  "frontend/src/components/marketing/sections/HeroSection.tsx": "Hero section with headline \"Dine Faster. Serve Smarter.\", subheadline, dual CTAs, and hero illustration with decorative gradient elements.",
+  "frontend/src/components/marketing/sections/ProblemSection.tsx": "Problem section highlighting four pain points (wait times, no-shows, kitchen overload, table turnover) with explicit callout about fragmented reservation/ordering systems.",
+  "frontend/src/components/marketing/sections/HowCravvoWorksSection.tsx": "Container section for the 7-step workflow visualization.",
+  "frontend/src/components/marketing/HowItWorksFlow.tsx": "Responsive workflow diagram showing 7 steps (reserve → pre-order → 60% payment → kitchen prep → arrival → add-ons → 40% payment) with icons, horizontal desktop layout, vertical mobile layout, and scroll-triggered animations.",
+  "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx": "Feature grid displaying five core pillars (reservation+pre-order, smart slots, 60/40 payment, real-time add-ons, kitchen grouping) with icons and descriptions.",
+  "frontend/src/components/marketing/sections/ForCustomersSection.tsx": "Customer benefits section with five benefit cards (minimal waiting, faster service, live status, flexible add-ons, predictable schedules).",
+  "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx": "Restaurant benefits section with five benefit cards and dashboard-style visual illustration showing operational tooling.",
+  "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx": "Kitchen Order Grouping explanation section with four advantages and kitchen grouping diagram visual.",
+  "frontend/src/components/marketing/sections/PricingSection.tsx": "SaaS-style pricing section with three tiers (Basic ₹1,499/month, Pro ₹3,999/month, Enterprise Custom) featuring highlighted Pro plan and clear CTAs.",
+  "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx": "Competitive advantages section displaying five reasons Cravvo wins (dine-in focus, risk sharing, operational intelligence, unit economics, infrastructure-level).",
+  "frontend/src/components/marketing/sections/FinalCTASection.tsx": "Final call-to-action section with gradient card, headline, and two prominent buttons (\"Partner With Cravvo\" and \"Request a Demo\").",
+  "frontend/src/hooks/useInView.ts": "Lightweight IntersectionObserver hook for triggering scroll-based reveal animations with configurable threshold and root margin.",
+  "frontend/src/lib/utils.ts": "Utility function for merging Tailwind classes using clsx and tailwind-merge.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as the marketing site uses only static content without backend queries."
+}
