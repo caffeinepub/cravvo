@@ -1,17 +1,21 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 3,
+  "projectStateVersion": 7,
   "summary": "Design and build a modern, premium, SaaS-style marketing website for Cravvo (a B2B2C dine-in restaurant operations platform) that clearly communicates its dine-in operating-system positioning and core workflow (reserve → pre-order → 60/40 payment → smart kitchen → dine-in add-ons).",
   "architectural_notes": [
     "Project name: Cravvo",
     "Website tone/brand: clean, intelligent, operational, premium; trust-driven scalable SaaS; minimal like Stripe/Toast/Square",
     "Homepage must include: Hero (headline/subheadline) + dual CTAs (For Restaurants / For Diners); Problem; How it Works flow; Core Product Pillars; For Customers; For Restaurants; Smart Kitchen Advantage; Pricing (Basic ₹1,499/mo, Pro ₹3,999/mo, Enterprise custom); Why Cravvo Wins; Final CTA (Partner With Cravvo / Request a Demo)",
     "Key differentiation messaging: not delivery/discount; integrated dine-in OS combining reservations, pre-ordering, smart kitchen coordination, and split payments to reduce wait/chaos",
-    "Design requirements: mobile-first responsive, clean typography, clear icons/flow diagrams, subtle workflow animations, dashboard-style visuals for restaurant side"
+    "Design requirements: mobile-first responsive, clean typography, clear icons/flow diagrams, subtle workflow animations, dashboard-style visuals for restaurant side",
+    "User approved proceeding to swap the new Cravvo logo into the live build (replace header/footer logo with the provided updated asset)."
   ],
-  "known_issues": [],
-  "isFixRequest": false,
-  "imageRequirements": "## Required Images\n- Cravvo wordmark logo, minimal premium SaaS style (cravvo-logo.dim_512x160.png)\n- Hero illustration showing a premium operational dine-in flow (reservation, pre-order, prep, arrival), abstract SaaS style (hero-ops-illustration.dim_1600x900.png)\n- Set of 8 minimal line icons for workflow steps and pillars, consistent stroke and style (cravvo-icons-set.dim_1024x1024.png)\n- Dashboard-style mock panel illustration for restaurant operations (kitchen/workload/slots), premium SaaS UI look (restaurant-dashboard-visual.dim_1400x900.png)\n- Simple kitchen order grouping mini-diagram illustration (kitchen-grouping-diagram.dim_1200x600.png)",
+  "known_issues": [
+    "Current logo asset is incorrect/outdated and needs to be replaced",
+    "Pages currently feel empty/sparse; layout and spacing need refinement so each page is neatly arranged"
+  ],
+  "isFixRequest": true,
+  "imageRequirements": "## Edit Images\n- Update logo artwork to match the uploaded logo image style with a clean/transparent background (cravvo-logo.dim_512x160.png > cravvo-logo-v2.dim_512x160.png)",
   "existing_features": [
     {
       "id": "feature-create-a-modern-premium-saas-style-responsive-mobile-first-marketing-homepage-for-cravvo-that-matches-the-tone-clean-intelligent-operational-trust-driven-minimal-yet-powerful-similar-sensibility-to-stripe-toast-square-and-clearly-positions-cravvo-as-a-dine-in-restaurant-operating-system-not-delivery-discount-use-english-for-all-user-facing-copy",
@@ -100,12 +104,48 @@
         "REQ-11"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-cravvo-logo-used-in-the-marketing-site-header-footer-with-the-newly-provided-logo-image-ensuring-it-renders-crisply-on-light-dark-backgrounds-and-at-common-sizes-header-height-32px-without-distortion",
+      "title": "Replace the current Cravvo logo used in the marketing site header/footer with the newly provided logo image, ensuring it renders crisply on light/dark backgrounds and at common sizes (header height ~32px) without distortion.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-refine-the-marketing-site-layout-spacing-so-the-pages-sections-no-longer-feel-empty-tighten-vertical-rhythm-improve-section-density-and-add-subtle-structure-e-g-section-dividers-background-tints-while-keeping-the-premium-minimal-saas-style-and-all-existing-section-content-and-order-unchanged",
+      "title": "Refine the marketing site layout/spacing so the pages/sections no longer feel empty: tighten vertical rhythm, improve section density, and add subtle structure (e.g., section dividers/background tints) while keeping the premium, minimal SaaS style and all existing section content and order unchanged.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-updated-cravvo-logo-asset-is-present-under-frontend-public-assets-generated-and-is-the-only-logo-used-in-the-marketing-site-header-and-footer",
+      "title": "Ensure the updated Cravvo logo asset is present under frontend/public/assets/generated and is the only logo used in the marketing site header and footer.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
     {
       "id": "AR-1",
       "summary": "Create Cravvo SaaS-style responsive homepage with required sections, CTAs, product pillars, workflow visual flow, and pricing",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Update/replace the Cravvo logo asset used on the website",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Improve page layouts so pages don’t feel empty (better arrangement, spacing, and section density across the site)",
       "reqIds": [],
       "status": "pending"
     }

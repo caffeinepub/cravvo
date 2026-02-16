@@ -1,290 +1,36 @@
 {
   "kind": "coverage_report",
   "version": "1.0",
-  "generatedAt": "2026-02-05T16:37:24.541Z",
+  "generatedAt": "2026-02-05T17:49:55.218Z",
   "sources": {
     "buildRequest": true,
     "implementationPlan": true
   },
   "requirements": {
-    "total": 11,
-    "implemented": 11,
+    "total": 1,
+    "implemented": 1,
     "items": [
       {
-        "id": "REQ-1",
-        "summary": "Create a modern, premium, SaaS-style responsive (mobile-first) marketing homepage for “Cravvo” that matches the tone: clean, intelligent, operational, trust-driven, minimal yet powerful (similar sensibility to Stripe / Toast / Square), and clearly positions Cravvo as a dine-in restaurant operating system (not delivery/discount). Use English for all user-facing copy.",
+        "id": "REQ-14",
+        "summary": "Ensure the updated Cravvo logo asset is present under frontend/public/assets/generated and is the only logo used in the marketing site header and footer.",
         "status": "implemented",
         "plannedFiles": [
-          "frontend/src/App.tsx",
-          "frontend/src/components/marketing/Layout.tsx",
-          "frontend/src/components/marketing/Section.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/App.tsx",
-          "frontend/src/components/marketing/Layout.tsx",
-          "frontend/src/components/marketing/Section.tsx"
-        ]
-      },
-      {
-        "id": "REQ-10",
-        "summary": "Define and apply a cohesive visual theme system across the homepage (colors, typography, spacing, and component styling) consistent with “premium operational SaaS”. Avoid blue+purple gradients; use a distinct, coherent palette suited for a restaurant-ops infrastructure brand.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/index.css",
-          "frontend/tailwind.config.js",
-          "frontend/src/components/marketing/Layout.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/index.css",
-          "frontend/tailwind.config.js",
-          "frontend/src/components/marketing/Layout.tsx"
-        ]
-      },
-      {
-        "id": "REQ-11",
-        "summary": "Add and use generated static image assets (logo + illustrations) under frontend/public/assets/generated and reference them directly from the frontend (do not serve images through the backend).",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/public/assets/generated/cravvo-logo.dim_512x160.png",
-          "frontend/public/assets/generated/hero-ops-illustration.dim_1600x900.png",
-          "frontend/public/assets/generated/cravvo-icons-set.dim_1024x1024.png",
-          "frontend/public/assets/generated/restaurant-dashboard-visual.dim_1400x900.png",
-          "frontend/public/assets/generated/kitchen-grouping-diagram.dim_1200x600.png",
+          "frontend/public/assets/generated/cravvo-logo-v2.dim_512x160.png",
           "frontend/src/components/marketing/BrandMark.tsx",
-          "frontend/src/components/marketing/sections/HeroSection.tsx",
-          "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
-          "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx"
+          "frontend/src/components/marketing/Layout.tsx",
+          "frontend/src/components/marketing/HomePage.tsx"
         ],
         "matchedFiles": [
-          "frontend/public/assets/generated/cravvo-logo.dim_512x160.png",
-          "frontend/public/assets/generated/hero-ops-illustration.dim_1600x900.png",
-          "frontend/public/assets/generated/cravvo-icons-set.dim_1024x1024.png",
-          "frontend/public/assets/generated/restaurant-dashboard-visual.dim_1400x900.png",
-          "frontend/public/assets/generated/kitchen-grouping-diagram.dim_1200x600.png",
-          "frontend/src/components/marketing/BrandMark.tsx",
-          "frontend/src/components/marketing/sections/HeroSection.tsx",
-          "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
-          "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx"
-        ]
-      },
-      {
-        "id": "REQ-2",
-        "summary": "Implement the required homepage sections in the specified order with the provided headlines, CTAs, and bullet content: Hero (headline “Dine Faster. Serve Smarter.” + subheadline + CTAs “For Restaurants” and “For Diners”), Problem section, How Cravvo Works (visual flow), Core Product Pillars, For Customers, For Restaurants, Smart Kitchen Advantage (Kitchen Order Grouping explanation), Pricing (Basic ₹1,499/month; Pro ₹3,999/month; Enterprise Custom), Why Cravvo Wins, and final Call to Action with “Partner With Cravvo” and “Request a Demo”.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/HomePage.tsx",
-          "frontend/src/components/marketing/sections/HeroSection.tsx",
-          "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx",
-          "frontend/src/App.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/HomePage.tsx",
-          "frontend/src/components/marketing/sections/HeroSection.tsx",
-          "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx",
-          "frontend/src/App.tsx"
-        ]
-      },
-      {
-        "id": "REQ-3",
-        "summary": "Design and implement a clear “How Cravvo Works” visual flow diagram (desktop: horizontal/stepped timeline; mobile: vertical stepper), using icons and short labels for each step, plus subtle animations for progression (e.g., fade/slide-in on scroll).",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/sections/HowCravvoWorksSection.tsx",
-          "frontend/src/components/marketing/HowItWorksFlow.tsx",
-          "frontend/src/hooks/useInView.ts"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/sections/HowCravvoWorksSection.tsx",
-          "frontend/src/components/marketing/HowItWorksFlow.tsx",
-          "frontend/src/hooks/useInView.ts"
-        ]
-      },
-      {
-        "id": "REQ-4",
-        "summary": "Create “Core Product Pillars” section presenting the five pillars as a premium SaaS feature grid with icons and 1–2 sentence explanations: (1) Table Reservation + Pre-Order, (2) Smart Slot & Prep-Time Intelligence, (3) 60/40 Split Payment Model, (4) Real-Time Add-On Ordering, (5) Kitchen Order Grouping.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx"
-        ]
-      },
-      {
-        "id": "REQ-5",
-        "summary": "Create separate “For Customers” and “For Restaurants” sections with benefit lists matching the provided bullets, using a clear visual split (e.g., two columns on desktop; stacked on mobile) and incorporating lightweight “dashboard-style” visuals for the restaurant side.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/sections/ForCustomersSection.tsx",
-          "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/sections/ForCustomersSection.tsx",
-          "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx"
-        ]
-      },
-      {
-        "id": "REQ-6",
-        "summary": "Implement “Smart Kitchen Advantage” section explaining Kitchen Order Grouping with the provided concepts (batch preparation of similar dishes, time-based grouping, reduced stress/manpower, faster consistent service) using a clear mini-diagram or annotated card layout.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx"
-        ]
-      },
-      {
-        "id": "REQ-7",
-        "summary": "Implement the Problem section highlighting long wait times, no-shows hurting revenue, kitchen overload during peak hours, and inefficient table turnover; explicitly emphasize that existing systems treat reservations and ordering separately.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/sections/ProblemSection.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/sections/ProblemSection.tsx"
-        ]
-      },
-      {
-        "id": "REQ-8",
-        "summary": "Implement a premium Pricing section for restaurants with three plans (Basic, Pro, Enterprise) using SaaS-style pricing cards, clearly communicating scalability and value. Include one primary action (e.g., “Request a Demo”) aligned with pricing.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/sections/PricingSection.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/sections/PricingSection.tsx"
-        ]
-      },
-      {
-        "id": "REQ-9",
-        "summary": "Implement a final Call to Action section with the CTA headline and two buttons labeled exactly “Partner With Cravvo” and “Request a Demo”. Ensure CTAs are visually prominent and accessible.",
-        "status": "implemented",
-        "plannedFiles": [
-          "frontend/src/components/marketing/sections/FinalCTASection.tsx"
-        ],
-        "matchedFiles": [
-          "frontend/src/components/marketing/sections/FinalCTASection.tsx"
+          "frontend/public/assets/generated/cravvo-logo-v2.dim_512x160.png"
         ]
       }
     ]
   },
   "changedFiles": [
-    "backend/main.mo",
     "build-request.json",
-    "build-template/Dockerfile",
-    "build-template/LICENSE",
-    "build-template/README.md",
-    "build-template/deploy.sh",
-    "build-template/icp.yaml",
-    "build-template/package.json",
-    "build-template/pnpm-lock.yaml",
-    "build-template/pnpm-workspace.yaml",
-    "build-template/scripts/prune-unused-images.js",
-    "build-template/scripts/resize-images.js",
-    "build-template/src/backend/canister.yaml",
-    "build-template/src/backend/system-idl/aaaaa-aa.did",
-    "build-template/src/frontend/canister.yaml",
-    "build-template/src/frontend/components.json",
-    "build-template/src/frontend/env.json",
-    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
-    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
-    "build-template/src/frontend/eslint.config.js",
-    "build-template/src/frontend/package.json",
-    "build-template/src/frontend/postcss.config.js",
-    "build-template/src/frontend/src/components/ui/accordion.tsx",
-    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
-    "build-template/src/frontend/src/components/ui/alert.tsx",
-    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
-    "build-template/src/frontend/src/components/ui/avatar.tsx",
-    "build-template/src/frontend/src/components/ui/badge.tsx",
-    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
-    "build-template/src/frontend/src/components/ui/button.tsx",
-    "build-template/src/frontend/src/components/ui/calendar.tsx",
-    "build-template/src/frontend/src/components/ui/card.tsx",
-    "build-template/src/frontend/src/components/ui/carousel.tsx",
-    "build-template/src/frontend/src/components/ui/chart.tsx",
-    "build-template/src/frontend/src/components/ui/checkbox.tsx",
-    "build-template/src/frontend/src/components/ui/collapsible.tsx",
-    "build-template/src/frontend/src/components/ui/command.tsx",
-    "build-template/src/frontend/src/components/ui/context-menu.tsx",
-    "build-template/src/frontend/src/components/ui/dialog.tsx",
-    "build-template/src/frontend/src/components/ui/drawer.tsx",
-    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
-    "build-template/src/frontend/src/components/ui/form.tsx",
-    "build-template/src/frontend/src/components/ui/hover-card.tsx",
-    "build-template/src/frontend/src/components/ui/input-otp.tsx",
-    "build-template/src/frontend/src/components/ui/input.tsx",
-    "build-template/src/frontend/src/components/ui/label.tsx",
-    "build-template/src/frontend/src/components/ui/menubar.tsx",
-    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
-    "build-template/src/frontend/src/components/ui/pagination.tsx",
-    "build-template/src/frontend/src/components/ui/popover.tsx",
-    "build-template/src/frontend/src/components/ui/progress.tsx",
-    "build-template/src/frontend/src/components/ui/radio-group.tsx",
-    "build-template/src/frontend/src/components/ui/resizable.tsx",
-    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
-    "build-template/src/frontend/src/components/ui/select.tsx",
-    "build-template/src/frontend/src/components/ui/separator.tsx",
-    "build-template/src/frontend/src/components/ui/sheet.tsx",
-    "build-template/src/frontend/src/components/ui/sidebar.tsx",
-    "build-template/src/frontend/src/components/ui/skeleton.tsx",
-    "build-template/src/frontend/src/components/ui/slider.tsx",
-    "build-template/src/frontend/src/components/ui/sonner.tsx",
-    "build-template/src/frontend/src/components/ui/switch.tsx",
-    "build-template/src/frontend/src/components/ui/table.tsx",
-    "build-template/src/frontend/src/components/ui/tabs.tsx",
-    "build-template/src/frontend/src/components/ui/textarea.tsx",
-    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
-    "build-template/src/frontend/src/components/ui/toggle.tsx",
-    "build-template/src/frontend/src/components/ui/tooltip.tsx",
-    "build-template/src/frontend/src/hooks/use-mobile.tsx",
-    "build-template/src/frontend/src/lib/utils.ts",
-    "build-template/src/frontend/tsconfig.json",
-    "build-template/src/frontend/vite.config.js",
-    "build-template/tsconfig.json",
-    "caffeine.lock.json",
     "feature_evidence.json",
-    "frontend-file-summaries.txt",
     "frontend-implementation-plan.json",
-    "frontend/index.css",
-    "frontend/index.html",
-    "frontend/public/assets/generated/cravvo-icons-set.dim_1024x1024.png",
-    "frontend/public/assets/generated/cravvo-logo.dim_512x160.png",
-    "frontend/public/assets/generated/hero-ops-illustration.dim_1600x900.png",
-    "frontend/public/assets/generated/kitchen-grouping-diagram.dim_1200x600.png",
-    "frontend/public/assets/generated/restaurant-dashboard-visual.dim_1400x900.png",
-    "frontend/src/App.tsx",
-    "frontend/src/backend.d.ts",
-    "frontend/src/backend.ts",
-    "frontend/src/components/marketing/BrandMark.tsx",
-    "frontend/src/components/marketing/HomePage.tsx",
-    "frontend/src/components/marketing/HowItWorksFlow.tsx",
-    "frontend/src/components/marketing/Layout.tsx",
-    "frontend/src/components/marketing/Section.tsx",
-    "frontend/src/components/marketing/sections/CoreProductPillarsSection.tsx",
-    "frontend/src/components/marketing/sections/FinalCTASection.tsx",
-    "frontend/src/components/marketing/sections/ForCustomersSection.tsx",
-    "frontend/src/components/marketing/sections/ForRestaurantsSection.tsx",
-    "frontend/src/components/marketing/sections/HeroSection.tsx",
-    "frontend/src/components/marketing/sections/HowCravvoWorksSection.tsx",
-    "frontend/src/components/marketing/sections/PricingSection.tsx",
-    "frontend/src/components/marketing/sections/ProblemSection.tsx",
-    "frontend/src/components/marketing/sections/SmartKitchenAdvantageSection.tsx",
-    "frontend/src/components/marketing/sections/WhyCravvoWinsSection.tsx",
-    "frontend/src/config.ts",
-    "frontend/src/declarations/backend.did.d.ts",
-    "frontend/src/declarations/backend.did.js",
-    "frontend/src/hooks/useActor.ts",
-    "frontend/src/hooks/useInView.ts",
-    "frontend/src/hooks/useInternetIdentity.ts",
-    "frontend/src/hooks/useQueries.ts",
-    "frontend/src/index.css",
-    "frontend/src/lib/utils.ts",
-    "frontend/src/main.tsx",
-    "frontend/src/ui-summary.json",
-    "frontend/src/utils/StorageClient.ts",
-    "frontend/tailwind.config.js",
+    "frontend/public/assets/generated/cravvo-logo-v2.dim_512x160.png",
     "project_state.json",
     "scratch/component-selection.json",
     "spec.md",

@@ -12,7 +12,7 @@ export function Section({ children, className, id, background = 'default' }: Sec
     <section
       id={id}
       className={cn(
-        'py-16 md:py-24 lg:py-32',
+        'py-12 md:py-16 lg:py-20 border-b border-border/30',
         background === 'muted' && 'bg-muted/30',
         className
       )}
@@ -31,8 +31,8 @@ interface SectionHeaderProps {
 
 export function SectionHeader({ title, subtitle, centered = true, className }: SectionHeaderProps) {
   return (
-    <div className={cn('mb-12 md:mb-16', centered && 'text-center', className)}>
-      <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold tracking-tight mb-4">
+    <div className={cn('mb-8 md:mb-12', centered && 'text-center', className)}>
+      <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold tracking-tight mb-3">
         {title}
       </h2>
       {subtitle && (

@@ -10,11 +10,11 @@ export function HeroSection() {
   };
 
   return (
-    <section className="relative overflow-hidden">
-      <div className="container py-20 md:py-28 lg:py-36">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+    <section className="relative overflow-hidden border-b border-border/30">
+      <div className="container py-16 md:py-20 lg:py-24">
+        <div className="grid lg:grid-cols-2 gap-10 items-center">
           {/* Left: Content */}
-          <div className="space-y-8">
+          <div className="space-y-6">
             <div className="inline-block">
               <span className="inline-flex items-center rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
                 Dine-in Operating System
